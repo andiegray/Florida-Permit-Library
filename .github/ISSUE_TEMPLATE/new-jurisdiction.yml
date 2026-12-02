@@ -1,0 +1,15 @@
+name: New jurisdiction
+description: Request coverage for a permitting authority that isn't covered yet.
+labels: ["jurisdiction"]
+body:
+  - type: input
+    id: jurisdiction
+    attributes: { label: Jurisdiction }
+    validations: { required: true }
+  - type: input
+    id: county
+    attributes: { label: County }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Official permitting page }

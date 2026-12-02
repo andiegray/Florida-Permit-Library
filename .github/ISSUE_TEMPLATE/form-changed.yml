@@ -1,0 +1,15 @@
+name: Form changed or link broken
+description: A permitting authority published a new form version, or a link stopped working.
+labels: ["form-change"]
+body:
+  - type: input
+    id: jurisdiction
+    attributes: { label: Jurisdiction, placeholder: "City of Example" }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Official URL of the new form or page }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: What changed? }
